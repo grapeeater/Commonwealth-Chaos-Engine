@@ -124,4 +124,10 @@ No Bethesda assets, game files or decompiled game scripts are in this repository
 generated on your machine from your own copy of `Fallout4.esm`. Fallout 4 is a trademark of
 Bethesda Softworks LLC; this project is not affiliated with or endorsed by Bethesda.
 
-No license has been chosen yet. Until one is, all rights are reserved.
+## License
+
+MIT, see [LICENSE](LICENSE). It covers this project's own source and documentation, not Fallout 4.
+
+The generator tools in `tools/` use [Mutagen](https://github.com/Mutagen-Modding/Mutagen) as a NuGet
+dependency, and Mutagen is GPL-3.0. Their source here is MIT, but a compiled build of those tools
+that bundles Mutagen falls under GPL-3.0 terms if you redistribute it.
