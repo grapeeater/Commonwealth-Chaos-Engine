@@ -1,0 +1,19 @@
+[12/06/2026 - 06:21:57PM] CCE log opened (PC-64)
+[12/06/2026 - 06:21:57PM] Init v1 - The Commonwealth doesn't revolve around you anymore.
+[12/06/2026 - 06:22:18PM] TEST begin. interior=False level=1 pos=-20606.607422,61565.625000,2040.381104
+[12/06/2026 - 06:22:18PM] TEST forms: XMarker=[Form < (0000003B)>] Vertibird=[ActorBase < (001AE11B)>] Synth=[ActorBase < (001681C7)>] TeleportIn=[SPELL < (00062BDC)>] Travelers=[RefCollectionAlias <alias Travelers on quest CCE_Director (07000815)>] Truce=[Faction < (07000801)>]
+[12/06/2026 - 06:22:18PM] Anchor found try=0 bearing=265.410278 dist=3392.470459 dz=0.000000
+[12/06/2026 - 06:22:18PM] TEST anchor OK at distance 3392.470459 loaded3D=True cellAttached=True
+[12/06/2026 - 06:22:38PM] TEST step 1: custom battle Raiders vs Gunners
+[12/06/2026 - 06:22:39PM] Anchor found try=0 bearing=187.896179 dist=3318.746338 dz=20.287476
+[12/06/2026 - 06:22:39PM] Spawned 4 Raiders (side 0, enc 0, reinforcement=False)
+[12/06/2026 - 06:22:40PM] Spawned 4 Gunners (side 1, enc 0, reinforcement=False)
+[12/06/2026 - 06:22:40PM] === START enc 0: CUSTOM Raiders x4 vs Gunners x4
+[12/06/2026 - 06:22:45PM] enc 0 -> FIGHT at pulse 1
+[12/06/2026 - 06:23:05PM] enc 0 [Territorial Dispute] phase=1 pulse=6 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:23:26PM] enc 0 [Territorial Dispute] phase=1 pulse=11 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:23:47PM] enc 0 [Territorial Dispute] phase=1 pulse=16 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:24:08PM] enc 0 [Territorial Dispute] phase=1 pulse=21 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:24:29PM] enc 0 [Territorial Dispute] phase=1 pulse=26 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:24:50PM] enc 0 [Territorial Dispute] phase=1 pulse=31 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
+[12/06/2026 - 06:25:10PM] enc 0 [Territorial Dispute] phase=1 pulse=36 waves=0 | Raiders 0/4 Gunners 4/4 | live=4 tracked=8
